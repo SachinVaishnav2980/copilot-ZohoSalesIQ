@@ -1,0 +1,18 @@
+[
+  {
+    "order_id": "ORD123",
+    "customer_id": "CUST101",
+    "status": "Out for delivery",
+    "items": ["Smart Watch"],
+    "amount": 2499,
+    "tracking_id": "TRK0012456"
+  },
+  {
+    "order_id": "ORD124",
+    "customer_id": "CUST102",
+    "status": "Delivered",
+    "items": ["Shoes"],
+    "amount": 1499,
+    "tracking_id": "TRK0098765"
+  }
+]

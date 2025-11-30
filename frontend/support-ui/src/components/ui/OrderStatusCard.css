@@ -1,0 +1,55 @@
+.order-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #e6e6e6;
+  margin: 8px 0;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+}
+
+.order-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.order-amount {
+  margin-top: 4px;
+  color: #0050e6;
+  font-weight: 500;
+}
+
+.order-timeline {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-timeline-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.circle {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #aaa;
+}
+
+.circle.active {
+  background: #0050e6;
+  border-color: #0050e6;
+}
+
+.stage-label {
+  font-size: 14px;
+  color: #444;
+}
+
+.tracking {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #1a1a1a;
+}

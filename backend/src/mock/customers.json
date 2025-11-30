@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CUST101",
+    "name": "Sachin Vaishnav",
+    "email": "sachin@example.com",
+    "phone": "+91-9876543210"
+  },
+  {
+    "id": "CUST102",
+    "name": "Aman Sharma",
+    "email": "aman@example.com",
+    "phone": "+91-9988776655"
+  },
+  {
+    "id": "CUST103",
+    "name": "sachin vaishnav",
+    "email": null,
+    "phone": null
+  },
+  {
+    "id": "CUST104",
+    "name": "Hii",
+    "email": null,
+    "phone": null
+  },
+  {
+    "id": "CUST105",
+    "name": "sachin vaishnav",
+    "email": null,
+    "phone": null
+  },
+  {
+    "id": "CUST106",
+    "name": "Customer",
+    "email": "vaishnavsachin286@gmail.com",
+    "phone": null
+  }
+]

@@ -1,0 +1,167 @@
+/* ============================================
+   ZOHO SALESIQ STYLE FLOATING BUTTON
+   Animated, modern launcher button
+============================================ */
+
+.zsiq-launcher {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  border: none;
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: float 3s ease-in-out infinite;
+  overflow: hidden;
+}
+
+.zsiq-launcher::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.zsiq-launcher:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.zsiq-launcher:hover {
+  transform: scale(1.1) translateY(-4px);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.5);
+}
+
+.zsiq-launcher:active {
+  transform: scale(0.95);
+}
+
+.zsiq-launcher .icon {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+.zsiq-launcher:hover .icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Floating Animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Pulse Animation */
+.zsiq-launcher::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 50%;
+  border: 2px solid #2563eb;
+  animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  opacity: 0;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+/* Notification Badge (optional) */
+.zsiq-launcher.has-notification::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 16px;
+  height: 16px;
+  background: #ef4444;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  animation: notification-pulse 2s ease-in-out infinite;
+}
+
+@keyframes notification-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .zsiq-launcher {
+    bottom: 24px;
+    right: 24px;
+    width: 58px;
+    height: 58px;
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .zsiq-launcher {
+    bottom: 16px;
+    right: 16px;
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+  }
+
+  .zsiq-launcher:hover {
+    transform: scale(1.05) translateY(-2px);
+  }
+}
+
+/* Entrance Animation */
+@keyframes launcherEntrance {
+  from {
+    opacity: 0;
+    transform: scale(0) rotate(-180deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.zsiq-launcher {
+  animation: launcherEntrance 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55),
+             float 3s ease-in-out 0.5s infinite;
+}
+

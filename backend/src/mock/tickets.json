@@ -1,0 +1,260 @@
+[
+  {
+    "ticket_id": "T1001",
+    "customer_id": "CUST101",
+    "issue": "Refund for smartwatch",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T33117",
+    "customer_id": "CUST103",
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-29T21:19:59.735Z"
+  },
+  {
+    "ticket_id": "T98187",
+    "customer_id": null,
+    "issue": "Support request: check_order",
+    "status": "Open",
+    "created_at": "2025-11-30T09:35:18.733Z"
+  },
+  {
+    "ticket_id": "T94849",
+    "customer_id": null,
+    "issue": "Support request: check_order_history",
+    "status": "Open",
+    "created_at": "2025-11-30T09:35:21.992Z"
+  },
+  {
+    "ticket_id": "T23007",
+    "customer_id": null,
+    "issue": "Support request: check_order",
+    "status": "Open",
+    "created_at": "2025-11-30T09:35:44.633Z"
+  },
+  {
+    "ticket_id": "T65309",
+    "customer_id": null,
+    "issue": "Support request: track-order",
+    "status": "Open",
+    "created_at": "2025-11-30T09:35:47.466Z"
+  },
+  {
+    "ticket_id": "T63511",
+    "customer_id": null,
+    "issue": "Support request: error",
+    "status": "Open",
+    "created_at": "2025-11-30T09:40:58.308Z"
+  },
+  {
+    "ticket_id": "T85674",
+    "customer_id": null,
+    "issue": "Support request: check_order_history",
+    "status": "Open",
+    "created_at": "2025-11-30T09:51:48.757Z"
+  },
+  {
+    "ticket_id": "T52397",
+    "customer_id": null,
+    "issue": "Support request: check-order-history",
+    "status": "Open",
+    "created_at": "2025-11-30T09:51:52.123Z"
+  },
+  {
+    "ticket_id": "T65452",
+    "customer_id": null,
+    "issue": "Support request: hello",
+    "status": "Open",
+    "created_at": "2025-11-30T09:52:35.536Z"
+  },
+  {
+    "ticket_id": "T47429",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T09:52:38.511Z"
+  },
+  {
+    "ticket_id": "T19370",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T09:56:40.587Z"
+  },
+  {
+    "ticket_id": "T64875",
+    "customer_id": null,
+    "issue": "Support request: general Assistance",
+    "status": "Open",
+    "created_at": "2025-11-30T09:56:43.148Z"
+  },
+  {
+    "ticket_id": "T27019",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T09:57:16.739Z"
+  },
+  {
+    "ticket_id": "T53727",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T09:57:19.610Z"
+  },
+  {
+    "ticket_id": "T26086",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T09:59:59.151Z"
+  },
+  {
+    "ticket_id": "T18243",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T10:02:41.860Z"
+  },
+  {
+    "ticket_id": "T26339",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T10:02:44.837Z"
+  },
+  {
+    "ticket_id": "T35535",
+    "customer_id": null,
+    "issue": "Support request: greet",
+    "status": "Open",
+    "created_at": "2025-11-30T10:11:04.483Z"
+  },
+  {
+    "ticket_id": "T94143",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T10:11:10.055Z"
+  },
+  {
+    "ticket_id": "T90366",
+    "customer_id": null,
+    "issue": "Support request: hello",
+    "status": "Open",
+    "created_at": "2025-11-30T10:17:21.814Z"
+  },
+  {
+    "ticket_id": "T89012",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T10:17:26.100Z"
+  },
+  {
+    "ticket_id": "T71536",
+    "customer_id": null,
+    "issue": "Support request: hello",
+    "status": "Open",
+    "created_at": "2025-11-30T10:19:05.714Z"
+  },
+  {
+    "ticket_id": "T58523",
+    "customer_id": "CUST104",
+    "issue": "Support request: unknown",
+    "status": "Open",
+    "created_at": "2025-11-30T10:19:09.613Z"
+  },
+  {
+    "ticket_id": "T15099",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T12:31:35.918Z"
+  },
+  {
+    "ticket_id": "T83522",
+    "customer_id": "CUST105",
+    "issue": "Support request: greet",
+    "status": "Open",
+    "created_at": "2025-11-30T12:31:53.739Z"
+  },
+  {
+    "ticket_id": "T36714",
+    "customer_id": "CUST106",
+    "issue": "Support request: provide_email",
+    "status": "Open",
+    "created_at": "2025-11-30T12:32:32.344Z"
+  },
+  {
+    "ticket_id": "T26224",
+    "customer_id": "CUST106",
+    "issue": "Support request: provide_info",
+    "status": "Open",
+    "created_at": "2025-11-30T12:32:34.388Z"
+  },
+  {
+    "ticket_id": "T46219",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T12:47:46.181Z"
+  },
+  {
+    "ticket_id": "T11528",
+    "customer_id": "CUST106",
+    "issue": "Support request: identification",
+    "status": "Open",
+    "created_at": "2025-11-30T12:48:19.449Z"
+  },
+  {
+    "ticket_id": "T25837",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T12:53:31.481Z"
+  },
+  {
+    "ticket_id": "T48579",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T12:57:54.856Z"
+  },
+  {
+    "ticket_id": "T56106",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T12:58:47.585Z"
+  },
+  {
+    "ticket_id": "T24486",
+    "customer_id": "CUST106",
+    "issue": "Support request: identify",
+    "status": "Open",
+    "created_at": "2025-11-30T12:59:16.894Z"
+  },
+  {
+    "ticket_id": "T32844",
+    "customer_id": null,
+    "issue": "Support request: info",
+    "status": "Open",
+    "created_at": "2025-11-30T13:00:46.070Z"
+  },
+  {
+    "ticket_id": "T44902",
+    "customer_id": "CUST106",
+    "issue": "Support request: identify",
+    "status": "Open",
+    "created_at": "2025-11-30T13:01:39.480Z"
+  },
+  {
+    "ticket_id": "T82478",
+    "customer_id": "CUST106",
+    "issue": "Support request: customer_info",
+    "status": "Open",
+    "created_at": "2025-11-30T13:01:41.308Z"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "q": "How do I return a product?",
+    "a": "To return a product, go to Orders -> select order -> Request Return. If the item is damaged, attach a photo in the return request."
+  },
+  {
+    "q": "What is your refund processing time?",
+    "a": "Refunds are processed within 5-7 business days after we receive and verify the return."
+  },
+  {
+    "q": "How can I track my order?",
+    "a": "You can track your order using the tracking link sent to your email or from the Orders page when logged in."
+  }
+]
