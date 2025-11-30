@@ -256,5 +256,26 @@
     "issue": "Support request: customer_info",
     "status": "Open",
     "created_at": "2025-11-30T13:01:41.308Z"
+  },
+  {
+    "ticket_id": "T32830",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T14:15:28.211Z"
+  },
+  {
+    "ticket_id": "T55760",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T14:15:30.249Z"
+  },
+  {
+    "ticket_id": "T55688",
+    "customer_id": null,
+    "issue": "Support request: greeting",
+    "status": "Open",
+    "created_at": "2025-11-30T14:19:13.372Z"
   }
 ]

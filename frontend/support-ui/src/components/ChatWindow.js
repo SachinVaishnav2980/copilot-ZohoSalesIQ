@@ -41,7 +41,8 @@ export default function ChatWindow({ close }) {
     setTyping(true);
 
     try {
-      const res = await axios.post("http://localhost:8000/api/agent", {
+      const apiUrl = process.env.REACT_APP_API_URL || "http://localhost:8000";
+      const res = await axios.post(`${apiUrl}/api/agent`, {
         message: query,
         context: {},
       });
