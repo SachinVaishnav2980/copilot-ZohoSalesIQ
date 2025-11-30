@@ -12,8 +12,9 @@
 .env.test.local
 .env.production
 .env.production.local
-*.env
-.env.*
+# Allow .env.example files (these are safe to commit)
+!.env.example
+!**/.env.example
 
 # Backend .env files
 backend/.env
